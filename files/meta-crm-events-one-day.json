@@ -1,0 +1,90 @@
+{
+ "data": [
+  {
+   "event_name": "Completed",
+   "event_time": 1791326417,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "5092295036884024"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger",
+    "value": 1575,
+    "currency": "USD"
+   }
+  },
+  {
+   "event_name": "Booked",
+   "event_time": 1791306663,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "5574908381327987"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  },
+  {
+   "event_name": "Qualified",
+   "event_time": 1791304099,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "1134519211016595"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  },
+  {
+   "event_name": "Qualified",
+   "event_time": 1791313357,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "1707434140611440"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  },
+  {
+   "event_name": "Qualified",
+   "event_time": 1791318916,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "4308156428160146"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  },
+  {
+   "event_name": "Qualified",
+   "event_time": 1791319783,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "8712287882575765"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  },
+  {
+   "event_name": "Qualified",
+   "event_time": 1791345284,
+   "action_source": "system_generated",
+   "user_data": {
+    "lead_id": "5590635536937043"
+   },
+   "custom_data": {
+    "event_source": "crm",
+    "lead_event_source": "Copper Ridge lead ledger"
+   }
+  }
+ ]
+}

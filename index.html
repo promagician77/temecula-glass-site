@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ads that pay for themselves in completed jobs: a two-shop auto glass and film account, worked through</title>
+<meta name="description" content="Budget split, lead ledger from call to completed job, offline conversion files for Google and Meta, and checked ad copy, scripts and shot lists for a fictional auto glass, ADAS, tint, PPF and ceramic shop in Temecula and Murrieta.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#panels">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <p class="who">Worked example for an auto glass and film shop with two locations</p>
+    <h1>Ads that pay for themselves in completed jobs, not in leads</h1>
+    <p class="lede">Copper Ridge Auto Glass &amp; Film is a fictional shop in Temecula and Murrieta: windshields, ADAS calibration, tint, PPF and ceramic coating, about $5,250 a month on Google and Meta. Everything below runs on code with planted mistakes it has to catch. The data is synthetic; the method is the point.</p>
+    <ul class="facts"><li><b>$2.31</b><span>a lead, for 50 a week from each of 10 ad sets at $5,000</span></li><li><b>41%</b><span>of platform-counted conversions were junk or repeats</span></li><li><b>0</b><span>errors in 531 revenue rows sent back</span></li><li><b>40</b><span>of 40 planted mistakes caught</span></li></ul>
+  </div>
+  <div class="shades" aria-hidden="true"><span class="s70">70%</span><span class="s50">50%</span><span class="s35">35%</span><span class="s20">20%</span><span class="s5">5%</span></div>
+</header>
+
+<nav class="tabs" aria-label="Sections"><div class="wrap"><div class="tablist" role="tablist" aria-label="Worked example sections">
+  <button role="tab" id="t-budget" aria-controls="p-budget" aria-selected="true" tabindex="0">Budget split</button>
+  <button role="tab" id="t-ledger" aria-controls="p-ledger" aria-selected="false" tabindex="-1">Lead ledger</button>
+  <button role="tab" id="t-uploads" aria-controls="p-uploads" aria-selected="false" tabindex="-1">Revenue back to the ads</button>
+  <button role="tab" id="t-creative" aria-controls="p-creative" aria-selected="false" tabindex="-1">Creative</button>
+  <button role="tab" id="t-plan" aria-controls="p-plan" aria-selected="false" tabindex="-1">First 90 days</button>
+  <button role="tab" id="t-measured" aria-controls="p-measured" aria-selected="false" tabindex="-1">Measured</button>
+</div></div></nav>
+
+<main id="panels" class="wrap">
+  <section role="tabpanel" id="p-budget" aria-labelledby="t-budget" tabindex="0">
+    <div class="intro">
+      <h2>Separate by service and city, without starving every campaign</h2>
+      <p>Meta's learning phase looks for about 50 results a week per ad set. Ten service-and-city ad sets split a budget like this one ten ways. Move the budget and see what each ad set actually gets.</p>
+    </div>
+    <div class="controls">
+      <label for="budget">Monthly ad budget <output id="budget-out" for="budget">$5,250</output></label>
+      <input type="range" id="budget" min="4500" max="6000" step="250" value="5250">
+      <fieldset class="seg"><legend>Structure</legend>
+        <label><input type="radio" name="structure" value="split" checked> One per service and city</label>
+        <label><input type="radio" name="structure" value="pooled"> By service group, both cities</label>
+      </fieldset>
+    </div>
+    <div class="cols cols-wide">
+      <div>
+        <h3 id="meta-chart-title">Meta ad sets: estimated leads a week</h3>
+        <div id="meta-chart" class="hbars" role="img" aria-labelledby="meta-chart-title"></div>
+        <p class="note">Estimates use the assumed costs per lead in <code>engine/data.mjs</code>. The line is the ~50 a week Meta looks for. The <em>needed</em> column is pure arithmetic: weekly budget ÷ 50.</p>
+      </div>
+      <div>
+        <h3>Google campaigns in this structure</h3>
+        <div id="google-table" class="tablewrap" tabindex="0" role="region" aria-label="Google campaigns"></div>
+      </div>
+    </div>
+    <div class="callout">
+      <h3>What I'd do instead</h3>
+      <ul>
+        <li>Google: split by service group (glass + ADAS, tint, PPF + ceramic) so each search intent gets its own ads and budget, with both cities targeted.</li>
+        <li>Meta: two ad sets (urgent glass, appearance), with Temecula and Murrieta in the creative and the radius, not in separate ad sets.</li>
+        <li>City still gets reported, from the lead: a call-tracking number and landing page per location, and the ZIP on every booking. The next tab reports by city without splitting the budget by city.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="p-ledger" aria-labelledby="t-ledger" tabindex="0" hidden>
+    <div class="intro">
+      <h2>One ledger from first call to completed job</h2>
+      <p>Ninety synthetic days of calls and forms. A rule set reads only what the shop can see (ZIP, phone, what was asked for, call length, the CRM) and marks each contact qualified or names why not. Then the shop's bookings close the loop.</p>
+    </div>
+    <div class="tiles" id="ledger-tiles"></div>
+    <div class="cols cols-wide">
+      <div>
+        <h3 id="ledger-chart-title">Counted by the platforms vs completed, by channel and service</h3>
+        <ul class="legend"><li><span class="key k1"></span>Counted as a conversion by Google or Meta</li><li><span class="key k2"></span>Completed jobs</li></ul>
+        <div id="ledger-chart" class="gbars" role="img" aria-labelledby="ledger-chart-title"></div>
+      </div>
+      <div>
+        <h3>Rank the same ten by</h3>
+        <fieldset class="seg"><legend class="sr">Ranking</legend>
+          <label><input type="radio" name="rank" value="reported" checked> Cost per counted lead</label>
+          <label><input type="radio" name="rank" value="revenue"> Revenue per ad dollar</label>
+        </fieldset>
+        <div id="rank-table" class="tablewrap" tabindex="0" role="region" aria-label="Channel and service ranking"></div>
+        <p class="note" id="rank-note"></p>
+      </div>
+    </div>
+    <div class="cols">
+      <div><h3>By city, from the lead's ZIP</h3><div id="city-table" class="tablewrap" tabindex="0" role="region" aria-label="By city"></div></div>
+      <div><h3>Why contacts were not qualified</h3><div id="reason-table" class="tablewrap" tabindex="0" role="region" aria-label="Reasons"></div></div>
+    </div>
+    <h3>A sample of contacts</h3>
+    <div id="sample-table" class="tablewrap" tabindex="0" role="region" aria-label="Sample contacts"></div>
+  </section>
+
+  <section role="tabpanel" id="p-uploads" aria-labelledby="t-uploads" tabindex="0" hidden>
+    <div class="intro">
+      <h2>Completed-job revenue goes back to Google and Meta</h2>
+      <p>So the bidding learns from jobs, not form fills. Google gets an offline conversion file keyed by the click ID; Meta gets CRM stage events keyed by the lead ID, once a day. A validator written separately from the builders checks both against the platforms' documented rules.</p>
+    </div>
+    <div class="tiles" id="upload-tiles"></div>
+    <div class="cols">
+      <div><h3>Google file, first rows</h3><pre class="code" id="google-sample" tabindex="0" aria-label="Google offline conversion file sample"></pre></div>
+      <div><h3>Meta CRM event, one</h3><pre class="code" id="meta-sample" tabindex="0" aria-label="Meta CRM event sample"></pre></div>
+    </div>
+    <div class="cols">
+      <div><h3>A typical first draft of the same files</h3><div id="naive-table" class="tablewrap" tabindex="0" role="region" aria-label="First draft errors"></div></div>
+      <div><h3>Planted mistakes the validator must catch</h3><div id="plant-table" class="tablewrap" tabindex="0" role="region" aria-label="Planted mistakes"></div></div>
+    </div>
+    <h3>Files</h3>
+    <ul class="downloads">
+      <li><a href="files/google-offline-conversions.csv" download>google-offline-conversions.csv</a>: synthetic, in the GCLID template's columns</li>
+      <li><a href="files/meta-crm-events-one-day.json" download>meta-crm-events-one-day.json</a>: one day's batch</li>
+      <li><a href="files/lead-ledger-synthetic.csv" download>lead-ledger-synthetic.csv</a>: all 90 days</li>
+    </ul>
+  </section>
+
+  <section role="tabpanel" id="p-creative" aria-labelledby="t-creative" tabindex="0" hidden>
+    <div class="intro">
+      <h2>Hooks, ads, scripts and shot lists, checked before anyone films</h2>
+      <p>Every line here passed the copy checker: Google's character limits, the California front-window tint line, "free glass" claims without the insurance condition, voiceover that fits 30 seconds, a hook in the first 3 seconds.</p>
+    </div>
+    <div class="checker">
+      <label for="copy-in">Try the checker on your own line</label>
+      <textarea id="copy-in" rows="2">35% tint all around, summer special</textarea>
+      <fieldset class="seg"><legend class="sr">Kind of line</legend>
+        <label><input type="radio" name="kind" value="headline" checked> Headline</label>
+        <label><input type="radio" name="kind" value="description"> Description</label>
+        <label><input type="radio" name="kind" value="any"> Meta text</label>
+      </fieldset>
+      <p id="copy-out" aria-live="polite"></p>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Google search ads</h3>
+        <fieldset class="seg"><legend class="sr">City</legend>
+          <label><input type="radio" name="city" value="Temecula" checked> Temecula</label>
+          <label><input type="radio" name="city" value="Murrieta"> Murrieta</label>
+        </fieldset>
+        <div id="rsa"></div>
+      </div>
+      <div><h3>Meta hooks</h3><div id="hooks"></div></div>
+    </div>
+    <h3>30-second scripts with shot lists for the videographer</h3>
+    <div id="scripts"></div>
+    <ul class="downloads"><li><a href="files/creative-brief-and-shot-lists.md" download>creative-brief-and-shot-lists.md</a></li></ul>
+  </section>
+
+  <section role="tabpanel" id="p-plan" aria-labelledby="t-plan" tabindex="0" hidden>
+    <div class="intro"><h2>The first 90 days</h2><p>Tracking before spend changes, because every later decision reads from it.</p></div>
+    <ol class="plan">
+      <li><h3>Days 1-14: measure first</h3><p>Audit both accounts and the search terms. Call tracking per location, form and booking events, the ledger with the shop's stages (qualified, booked, completed). Decide whether Google's AI-qualified call leads match the shop's own call notes. No budget moves yet beyond cutting obvious waste: irrelevant search terms, out-of-area clicks, duplicate conversions.</p></li>
+      <li><h3>Days 15-45: rebuild the structure</h3><p>Google by service group with both cities targeted; Meta down to two ad sets. Landing pages per service with the location number. Ads and the first two videos from the scripts. Completed-job values start flowing back daily.</p></li>
+      <li><h3>Days 46-90: optimise on jobs</h3><p>Shift budget toward cost per completed job and revenue per ad dollar, by service and city. Test offers (chip repair, tint packages, PPF + ceramic bundles). Monthly review: what moved, what I'd change next, what I need from the shop.</p></li>
+    </ol>
+    <div class="callout">
+      <h3>Emerging AI ad platforms</h3>
+      <p>Tested only after the ledger exists, with a capped slice of budget, judged on cost per completed job like everything else. Candidates: ChatGPT's self-serve ads (opened to US advertisers in 2026), Microsoft Advertising across Copilot and Bing, and Google's own AI features in Search. Google Local Services Ads now lists auto glass and tint categories: pay per lead, worth a test where available.</p>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="p-measured" aria-labelledby="t-measured" tabindex="0" hidden>
+    <div class="cols">
+      <div><h2>Measured</h2><ul class="plain"><li>32 of 32 checks pass across 4 test suites (budget, lead ledger, upload files, creative).</li><li>$5,000 a month split into 10 ad sets is $115 a week each; reaching about 50 results a week would take $2.31 a lead.</li><li>At the page's $5,250 budget and the assumed costs per lead, the best of 10 service-and-city Meta ad sets gets about 4.6 leads a week; with 2 ad sets, each gets 6.9 to 15.</li><li>Over 90 synthetic days the platforms counted 539 conversions; 222 (41%) were junk or repeats. The ledger qualified 351; 118 booked and 101 completed for $70,237.</li><li>The cheapest lead by the platforms' count (Meta tint) ranks 6 of 10 on completed revenue per ad dollar.</li><li>Google offline conversion file: 321 rows, 0 errors. Meta CRM events: 210 in 78 daily batches, 0 errors. A typical first draft of the same files: 626 and 1,457 errors.</li><li>Planted mistakes caught: 13 of 13 contacts given the right reason, 17 of 17 file mistakes, 10 of 10 copy mistakes.</li><li>113 ad lines, hooks and scripts pass the copy checker.</li><li>Browser QA: 0 axe (WCAG 2.1 AA) violations over 24 views at 1360 and 390 px in light and dark; 19 of 19 interaction checks pass.</li></ul></div>
+      <div><h2>Not measured</h2><ul class="plain"><li>Your accounts, costs per lead, junk rates, prices and job values: every input is an assumption in engine/data.mjs. The method is shown, not your results.</li><li>Google's AI-qualified call leads (call recording is on by default and Google's AI decides which calls count): the platform view here uses the call-length fallback.</li><li>Calls made straight from call assets carry no click ID; they need Google's phone-call import, which is not built here.</li><li>Uploads to real Google Ads and Meta accounts. The consent columns and Data Manager connection are set up against your account's own template.</li><li>Meta's CRM event rules (7-day event window, lead_id format, 200 leads a month for conversion-leads optimisation) come from third-party guides, not Meta's own page.</li><li>How the ads and videos perform with real audiences: the copy is checked against rules, not tested. The tint and &quot;free glass&quot; rules are working defaults, not legal advice.</li><li>Emerging AI ad platforms: assessed on paper only.</li></ul></div>
+    </div>
+    <h3>What was run</h3>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Suites and commands"><table><caption class="sr">Suites and commands</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Command</th></tr></thead><tbody><tr><td>budget</td><td>12 of 12 pass</td><td>node tests/budget.test.mjs</td></tr><tr><td>creative</td><td>5 of 5 pass</td><td>node tests/creative.test.mjs</td></tr><tr><td>ledger</td><td>9 of 9 pass</td><td>node tests/ledger.test.mjs</td></tr><tr><td>uploads</td><td>6 of 6 pass</td><td>node tests/uploads.test.mjs</td></tr><tr><td>browser QA</td><td>pass</td><td>node tools/site_qa.mjs</td></tr></tbody></table></div>
+  </section>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<footer class="foot"><div class="wrap"><p>Copper Ridge Auto Glass &amp; Film, its leads, prices and every figure on this page are fictional and synthetic. Platform rules were checked against Google's help pages; Meta's CRM event rules against third-party guides. Nothing here is legal advice.</p><p>Prepared by Santiago</p></div></footer>
+</body>
+</html>
